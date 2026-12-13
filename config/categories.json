@@ -1,0 +1,11 @@
+{
+  "Documentos": [".pdf", ".doc", ".docx", ".txt", ".odt"],
+  "Imagens": [".jpg", ".jpeg", ".png", ".gif", ".svg", ".webp"],
+  "Planilhas": [".xls", ".xlsx", ".csv", ".ods"],
+  "Vídeos": [".mp4", ".avi", ".mkv", ".mov"],
+  "Áudios": [".mp3", ".wav", ".flac", ".aac"],
+  "Compactados": [".zip", ".rar", ".7z", ".tar", ".gz"],
+  "Executáveis": [".exe", ".msi"],
+  "Programação": [".py", ".c", ".cpp", ".java", ".js", ".html", ".css"],
+  "Outros": []
+}

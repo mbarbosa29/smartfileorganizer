@@ -1,0 +1,2017 @@
+[
+  {
+    "timestamp": "2026-12-06T22:05:53.185412+00:00",
+    "moves": [
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\004247_pv_pvv_al_xxx_qui_3_vol2_liv_xxx_f3_c5_x_er318.pdf",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\004247_pv_pvv_al_xxx_qui_3_vol2_liv_xxx_f3_c5_x_er318.pdf",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\01_Codigo_Cabecalhos_e_Algoritmos.docx",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\01_Codigo_Cabecalhos_e_Algoritmos.docx",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\02A_Inventor_Extrusao_01.mkv",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Vídeos\\02A_Inventor_Extrusao_01.mkv",
+        "category": "Vídeos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\03A_Inventor_Extrusao_02.mkv",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Vídeos\\03A_Inventor_Extrusao_02.mkv",
+        "category": "Vídeos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\10771616_Matheus_Barbosa_Tarefa09.dwg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Outros\\10771616_Matheus_Barbosa_Tarefa09.dwg",
+        "category": "Outros"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\10771616_MatheusBarbosa_Tarefa09 (1) (1).ipt",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Outros\\10771616_MatheusBarbosa_Tarefa09 (1) (1).ipt",
+        "category": "Outros"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\10771616_MatheusBarbosa_Tarefa09 (1).ipt",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Outros\\10771616_MatheusBarbosa_Tarefa09 (1).ipt",
+        "category": "Outros"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\10771616_MatheusBarbosa_Tarefa09.ipt",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Outros\\10771616_MatheusBarbosa_Tarefa09.ipt",
+        "category": "Outros"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\10771616_tarefa4.txt",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\10771616_tarefa4.txt",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\1;2.jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\1;2.jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\20260312_144707 (1).jpg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\20260312_144707 (1).jpg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\20260312_144707.jpg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\20260312_144707.jpg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\20260312_144757 (1).jpg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\20260312_144757 (1).jpg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\20260312_144757.jpg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\20260312_144757.jpg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\20260312_144827 (1).jpg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\20260312_144827 (1).jpg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\20260312_144827.jpg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\20260312_144827.jpg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\20260312_144850 (1).jpg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\20260312_144850 (1).jpg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\20260312_144850.jpg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\20260312_144850.jpg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\20260312_144903 (1).jpg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\20260312_144903 (1).jpg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\20260312_144903.jpg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\20260312_144903.jpg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\20260312_144919 (1).jpg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\20260312_144919 (1).jpg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\20260312_144919.jpg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\20260312_144919.jpg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\20260312_144934 (1).jpg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\20260312_144934 (1).jpg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\20260312_144934.jpg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\20260312_144934.jpg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\20260312_144948 (1).jpg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\20260312_144948 (1).jpg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\20260312_144948.jpg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\20260312_144948.jpg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\20260312_145001 (1).jpg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\20260312_145001 (1).jpg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\20260312_145001.jpg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\20260312_145001.jpg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\20260312_145022 (1).jpg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\20260312_145022 (1).jpg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\20260312_145022.jpg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\20260312_145022.jpg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\20260312_145037.jpg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\20260312_145037.jpg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\20260312_145050.jpg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\20260312_145050.jpg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\20260312_145148.jpg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\20260312_145148.jpg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\20260312_145204 (1).jpg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\20260312_145204 (1).jpg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\20260312_145204.jpg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\20260312_145204.jpg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\20260312_145220.jpg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\20260312_145220.jpg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\20260312_145238.jpg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\20260312_145238.jpg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\20260312_145250.jpg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\20260312_145250.jpg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\20_visual_mind_maps_modal_verbs_projector (1).pptx",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Outros\\20_visual_mind_maps_modal_verbs_projector (1).pptx",
+        "category": "Outros"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\20_visual_mind_maps_modal_verbs_projector.pptx",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Outros\\20_visual_mind_maps_modal_verbs_projector.pptx",
+        "category": "Outros"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\3. Figuras semânticas III.pdf",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\3. Figuras semânticas III.pdf",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\5. Figuras sintáticas II.pdf",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\5. Figuras sintáticas II.pdf",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\581.80-desktop-win10-win11-64bit-international-dch-whql.exe",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Executáveis\\581.80-desktop-win10-win11-64bit-international-dch-whql.exe",
+        "category": "Executáveis"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\5;6 (1).jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\5;6 (1).jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\5;6.jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\5;6.jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\6. Tipos de textos.pdf",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\6. Tipos de textos.pdf",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\_c_Users_User_Downloads_campeonato                                                   2026-11-19 11-09-39.mp4",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Vídeos\\_c_Users_User_Downloads_campeonato                                                   2026-11-19 11-09-39.mp4",
+        "category": "Vídeos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\Algoritmos e Programação II.txt",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\Algoritmos e Programação II.txt",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\analisador_dados_corrigido (1).zip",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Compactados\\analisador_dados_corrigido (1).zip",
+        "category": "Compactados"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\analisador_dados_corrigido.zip",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Compactados\\analisador_dados_corrigido.zip",
+        "category": "Compactados"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\Anexo II da Portaria SMT nº 50_2019 - Formulário de Solicitação - B.U Pessoa com Deficiência.pdf",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\Anexo II da Portaria SMT nº 50_2019 - Formulário de Solicitação - B.U Pessoa com Deficiência.pdf",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\anexos.zip",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Compactados\\anexos.zip",
+        "category": "Compactados"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\AppDesktop-Windows-x64-103530.zip",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Compactados\\AppDesktop-Windows-x64-103530.zip",
+        "category": "Compactados"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\apresentacao.pptx",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Outros\\apresentacao.pptx",
+        "category": "Outros"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\apresentação cidades inteligentes.pptx",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Outros\\apresentação cidades inteligentes.pptx",
+        "category": "Outros"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\apresentação nuclear template.pptx",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Outros\\apresentação nuclear template.pptx",
+        "category": "Outros"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\apresentação nuclear.pptx",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Outros\\apresentação nuclear.pptx",
+        "category": "Outros"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\archive.zip",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Compactados\\archive.zip",
+        "category": "Compactados"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\ATIVIDADE 2 - RNR - AR.docx",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\ATIVIDADE 2 - RNR - AR.docx",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\Atividade de classe 1 - Energia - CA (2).docx",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\Atividade de classe 1 - Energia - CA (2).docx",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\Atividade Extensionista - Ciências do Ambiente.docx",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\Atividade Extensionista - Ciências do Ambiente.docx",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\att Roteiro TEÍSMO, aulas 13,14.pptx",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Outros\\att Roteiro TEÍSMO, aulas 13,14.pptx",
+        "category": "Outros"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\ATUALIDADES--Aula 1 - Introdução.pdf",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\ATUALIDADES--Aula 1 - Introdução.pdf",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\AULA 08 - RELAÇÕES MÉTRICA DE UMA CIRCUNFERÊNCIA E ARCOS DE CIRCUNFERÊNCIA 2025 (1).pptx",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Outros\\AULA 08 - RELAÇÕES MÉTRICA DE UMA CIRCUNFERÊNCIA E ARCOS DE CIRCUNFERÊNCIA 2025 (1).pptx",
+        "category": "Outros"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\AULA 08 - RELAÇÕES MÉTRICA DE UMA CIRCUNFERÊNCIA E ARCOS DE CIRCUNFERÊNCIA 2025 (2).pptx",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Outros\\AULA 08 - RELAÇÕES MÉTRICA DE UMA CIRCUNFERÊNCIA E ARCOS DE CIRCUNFERÊNCIA 2025 (2).pptx",
+        "category": "Outros"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\AULA 08 - RELAÇÕES MÉTRICA DE UMA CIRCUNFERÊNCIA E ARCOS DE CIRCUNFERÊNCIA 2025 (3).pptx",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Outros\\AULA 08 - RELAÇÕES MÉTRICA DE UMA CIRCUNFERÊNCIA E ARCOS DE CIRCUNFERÊNCIA 2025 (3).pptx",
+        "category": "Outros"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\AULA 08 - RELAÇÕES MÉTRICA DE UMA CIRCUNFERÊNCIA E ARCOS DE CIRCUNFERÊNCIA 2025.pptx",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Outros\\AULA 08 - RELAÇÕES MÉTRICA DE UMA CIRCUNFERÊNCIA E ARCOS DE CIRCUNFERÊNCIA 2025.pptx",
+        "category": "Outros"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\AULA 9  RESUMO DO CONTEÚDO REAÇÕES DE OXIDAÇÃO-REDUÇÃO EXERCÍCIOS TIPOS  ATIVIDADE AVALIATIVA 2 1er semestre 2026.ppt",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Outros\\AULA 9  RESUMO DO CONTEÚDO REAÇÕES DE OXIDAÇÃO-REDUÇÃO EXERCÍCIOS TIPOS  ATIVIDADE AVALIATIVA 2 1er semestre 2026.ppt",
+        "category": "Outros"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\Aula Nro 2 Dissoluções Conceitos Cálculos químicos em soluções 1er Semestre 2026 em PDF.ppt",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Outros\\Aula Nro 2 Dissoluções Conceitos Cálculos químicos em soluções 1er Semestre 2026 em PDF.ppt",
+        "category": "Outros"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\Aula Nro. 3  Diluição das soluções Cálculos químicos 1er Semestre 2026 em PDF_6b7271d2528b50ac081ca77dc7e7dda3 (1).pdf",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\Aula Nro. 3  Diluição das soluções Cálculos químicos 1er Semestre 2026 em PDF_6b7271d2528b50ac081ca77dc7e7dda3 (1).pdf",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\Aula Nro. 3  Diluição das soluções Cálculos químicos 1er Semestre 2026 em PDF_6b7271d2528b50ac081ca77dc7e7dda3 (2).pdf",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\Aula Nro. 3  Diluição das soluções Cálculos químicos 1er Semestre 2026 em PDF_6b7271d2528b50ac081ca77dc7e7dda3 (2).pdf",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\Aula Nro. 3  Diluição das soluções Cálculos químicos 1er Semestre 2026 em PDF_6b7271d2528b50ac081ca77dc7e7dda3.pdf",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\Aula Nro. 3  Diluição das soluções Cálculos químicos 1er Semestre 2026 em PDF_6b7271d2528b50ac081ca77dc7e7dda3.pdf",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\aula05_10771616_MatheusBarbosa_tarefa06.ipt",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Outros\\aula05_10771616_MatheusBarbosa_tarefa06.ipt",
+        "category": "Outros"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\Aula_06_Tarefa_02_e_03.jpg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\Aula_06_Tarefa_02_e_03.jpg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\Autodesk_Inventor_Professional_2025_4_2_en-US_setup_webinstall.exe",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Executáveis\\Autodesk_Inventor_Professional_2025_4_2_en-US_setup_webinstall.exe",
+        "category": "Executáveis"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\Autodesk_Inventor_Professional_2027_1_English_en-US_setup_webinstall.exe",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Executáveis\\Autodesk_Inventor_Professional_2027_1_English_en-US_setup_webinstall.exe",
+        "category": "Executáveis"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\autosave.chc",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Outros\\autosave.chc",
+        "category": "Outros"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\Bilhete_Unico_Especial_Dados_do_Solicitante.pdf",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\Bilhete_Unico_Especial_Dados_do_Solicitante.pdf",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\Bilhete_Unico_Especial_Formulario_Oficial_Preenchido.pdf",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\Bilhete_Unico_Especial_Formulario_Oficial_Preenchido.pdf",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\Bilhete_Unico_Especial_Formulario_Oficial_PREENCHIDO_CORRETO.pdf",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\Bilhete_Unico_Especial_Formulario_Oficial_PREENCHIDO_CORRETO.pdf",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\boleto (1).pdf",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\boleto (1).pdf",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\boleto (2).pdf",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\boleto (2).pdf",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\boleto (3).pdf",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\boleto (3).pdf",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\boleto (4).pdf",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\boleto (4).pdf",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\boleto (5).pdf",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\boleto (5).pdf",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\Boleto.pdf",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\Boleto.pdf",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\brModelo (1) (1).jar",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Outros\\brModelo (1) (1).jar",
+        "category": "Outros"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\brModelo (1).jar",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Outros\\brModelo (1).jar",
+        "category": "Outros"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\cad_tarefa08.png",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\cad_tarefa08.png",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\Campeonato.zip",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Compactados\\Campeonato.zip",
+        "category": "Compactados"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\Campeonato_PENDRIVE.zip",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Compactados\\Campeonato_PENDRIVE.zip",
+        "category": "Compactados"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\CamScanner 17-02-2025 20.33.pdf",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\CamScanner 17-02-2025 20.33.pdf",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\Cap.7 - PLANOS-teoria_mack_s_ex.pdf",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\Cap.7 - PLANOS-teoria_mack_s_ex.pdf",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\carteirinha.pdf",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\carteirinha.pdf",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\Cena de Batman o cavaleiro das trevas.jpg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\Cena de Batman o cavaleiro das trevas.jpg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\ChatGPT Installer.exe",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Executáveis\\ChatGPT Installer.exe",
+        "category": "Executáveis"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\cidades inteligentes.pptx",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Outros\\cidades inteligentes.pptx",
+        "category": "Outros"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\Claude Setup (1).exe",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Executáveis\\Claude Setup (1).exe",
+        "category": "Executáveis"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\Claude Setup.exe",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Executáveis\\Claude Setup.exe",
+        "category": "Executáveis"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\codeblocks-25.03mingw-setup.exe",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Executáveis\\codeblocks-25.03mingw-setup.exe",
+        "category": "Executáveis"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\config.chc",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Outros\\config.chc",
+        "category": "Outros"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\controle_faltas.xlsx",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Planilhas\\controle_faltas.xlsx",
+        "category": "Planilhas"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\CV LUCIANA SOBREIRA_Analista_Eventos(1) (1).pdf",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\CV LUCIANA SOBREIRA_Analista_Eventos(1) (1).pdf",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\CV LUCIANA SOBREIRA_Analista_Eventos(1) (2).pdf",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\CV LUCIANA SOBREIRA_Analista_Eventos(1) (2).pdf",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\CV LUCIANA SOBREIRA_Analista_Eventos(1).pdf",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\CV LUCIANA SOBREIRA_Analista_Eventos(1).pdf",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\CV_Luciana_Sobreira.docx",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\CV_Luciana_Sobreira.docx",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\dados_filtrados.csv",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Planilhas\\dados_filtrados.csv",
+        "category": "Planilhas"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\declaração_matricula.pdf",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\declaração_matricula.pdf",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\deepseek-harness-0.2.2-rc.5-win-x64.exe",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Executáveis\\deepseek-harness-0.2.2-rc.5-win-x64.exe",
+        "category": "Executáveis"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\DERIVADAS.pptx",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Outros\\DERIVADAS.pptx",
+        "category": "Outros"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\desktop.ini",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Outros\\desktop.ini",
+        "category": "Outros"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\dia1_treino_ajustado.pbix",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Outros\\dia1_treino_ajustado.pbix",
+        "category": "Outros"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\dia1_treino_v2.pbix",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Outros\\dia1_treino_v2.pbix",
+        "category": "Outros"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\documento_completo (1).pdf",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\documento_completo (1).pdf",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\documento_completo.pdf",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\documento_completo.pdf",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\download (1).jpg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\download (1).jpg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\download.jpg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\download.jpg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\ds_SSP_PolicyProductivity_SP-BR_utf8_2001-2021_v5(in).csv",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Planilhas\\ds_SSP_PolicyProductivity_SP-BR_utf8_2001-2021_v5(in).csv",
+        "category": "Planilhas"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\Energia-Nuclear-como-Alternativa-Sustentavel.pdf",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\Energia-Nuclear-como-Alternativa-Sustentavel.pdf",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\Energia-Nuclear-como-Alternativa-Sustentavel.pptx",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Outros\\Energia-Nuclear-como-Alternativa-Sustentavel.pptx",
+        "category": "Outros"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\Energia_Nuclear_SemTabelas.docx",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\Energia_Nuclear_SemTabelas.docx",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\Engineering-1.2.0-v1.zip",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Compactados\\Engineering-1.2.0-v1.zip",
+        "category": "Compactados"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\Estruturas de Dados e Algoritmos.docx",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\Estruturas de Dados e Algoritmos.docx",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\Estudar, vivenciar e ensinar (3) (1) (1).docx",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\Estudar, vivenciar e ensinar (3) (1) (1).docx",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\estudo_Prog.c",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Programação\\estudo_Prog.c",
+        "category": "Programação"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\estudo_Prog.exe",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Executáveis\\estudo_Prog.exe",
+        "category": "Executáveis"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\estudo_Prog.o",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Outros\\estudo_Prog.o",
+        "category": "Outros"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\evidencia_apresentacaoalvo.jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\evidencia_apresentacaoalvo.jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\evidencia_lixeiraprototipo.jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\evidencia_lixeiraprototipo.jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\evidencia_prototipo2.jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\evidencia_prototipo2.jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\evidencia_site.png",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\evidencia_site.png",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\evox-desktop-windows-x64-setup-28651743.exe",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Executáveis\\evox-desktop-windows-x64-setup-28651743.exe",
+        "category": "Executáveis"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\exercicio5_notas.c",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Programação\\exercicio5_notas.c",
+        "category": "Programação"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\exercicio6_numero_perfeito.c",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Programação\\exercicio6_numero_perfeito.c",
+        "category": "Programação"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\exercicio7_conta_bancaria.c",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Programação\\exercicio7_conta_bancaria.c",
+        "category": "Programação"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\fig DESENVOLVIMENTO DO C. DE COSMOVISÃO PARTE II.pptx",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Outros\\fig DESENVOLVIMENTO DO C. DE COSMOVISÃO PARTE II.pptx",
+        "category": "Outros"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\FIS 1'2 (1).jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\FIS 1'2 (1).jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\FIS 1'2.jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\FIS 1'2.jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\FIS 1;2.jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\FIS 1;2.jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\FIS 3'4 (1).jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\FIS 3'4 (1).jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\FIS 3'4.jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\FIS 3'4.jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\FIS 3;4.jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\FIS 3;4.jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\fisica micrometro.docx",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\fisica micrometro.docx",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\Folha 21 e 22-1_250819_220935 (1).pdf",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\Folha 21 e 22-1_250819_220935 (1).pdf",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\Folha 21 e 22-1_250819_220935.pdf",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\Folha 21 e 22-1_250819_220935.pdf",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\FOLHA AULA 12 (F2) TURMA ExtN2025.pdf",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\FOLHA AULA 12 (F2) TURMA ExtN2025.pdf",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\Formulario-de-Documentacao-Comprobatoria.pdf",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\Formulario-de-Documentacao-Comprobatoria.pdf",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\Formulario_Bilhete_Unico_Editavel.docx",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\Formulario_Bilhete_Unico_Editavel.docx",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\Frente 1 - Aulas 19 e 20 (Introdução aos logaritmos).pdf",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\Frente 1 - Aulas 19 e 20 (Introdução aos logaritmos).pdf",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\Frente 1 - Aulas 21 e 22 (Propriedades dos Logaritmos).pdf",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\Frente 1 - Aulas 21 e 22 (Propriedades dos Logaritmos).pdf",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\Frente 1 - Aulas 23 e 24 (Função Logarítmica).pdf",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\Frente 1 - Aulas 23 e 24 (Função Logarítmica).pdf",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\Frente 1 - Aulas 25 e 26 (Equação e Inequação Logarítmica).pdf",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\Frente 1 - Aulas 25 e 26 (Equação e Inequação Logarítmica).pdf",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\Frente 1 - Aulas 33 e 34 (Relação Fundamental).pdf",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\Frente 1 - Aulas 33 e 34 (Relação Fundamental).pdf",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\Gabarito (1).pdf",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\Gabarito (1).pdf",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\Gabarito (2).pdf",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\Gabarito (2).pdf",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\Gabarito (3).pdf",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\Gabarito (3).pdf",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\Gabarito (4).pdf",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\Gabarito (4).pdf",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\Gabarito (5).pdf",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\Gabarito (5).pdf",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\Gabarito (6).pdf",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\Gabarito (6).pdf",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\Gabarito e Resolução - Avaliacao Diagnostica - Poliedro Online 2025.pdf",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\Gabarito e Resolução - Avaliacao Diagnostica - Poliedro Online 2025.pdf",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\Gabarito.pdf",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\Gabarito.pdf",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\GeminiSetup (1).exe",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Executáveis\\GeminiSetup (1).exe",
+        "category": "Executáveis"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\GeminiSetup.exe",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Executáveis\\GeminiSetup.exe",
+        "category": "Executáveis"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\GitHubDesktopSetup-x64.exe",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Executáveis\\GitHubDesktopSetup-x64.exe",
+        "category": "Executáveis"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\histograma_distribuicao_2020.ipynb",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Outros\\histograma_distribuicao_2020.ipynb",
+        "category": "Outros"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\historico-atuacoes-mercado-cambio.csv",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Planilhas\\historico-atuacoes-mercado-cambio.csv",
+        "category": "Planilhas"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\Inscrição Unicamp 2026.pdf",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\Inscrição Unicamp 2026.pdf",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\jre-8u441-windows-x64.exe",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Executáveis\\jre-8u441-windows-x64.exe",
+        "category": "Executáveis"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\kimi_3.2.29--downloadid-0c73d5c1a146fe4ec2a1c1045722c6996c.exe",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Executáveis\\kimi_3.2.29--downloadid-0c73d5c1a146fe4ec2a1c1045722c6996c.exe",
+        "category": "Executáveis"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\Lab 11.txt",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\Lab 11.txt",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\LAB 7 - Exercícios do Laboratório 7.pdf",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\LAB 7 - Exercícios do Laboratório 7.pdf",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\lab 8.txt",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\lab 8.txt",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\Lab09.txt",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\Lab09.txt",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\lab1",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Outros\\lab1",
+        "category": "Outros"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\lab12-atualizado.txt",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\lab12-atualizado.txt",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\lab12-CORRETO",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Outros\\lab12-CORRETO",
+        "category": "Outros"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\lab7_matheusbarbosa.txt",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\lab7_matheusbarbosa.txt",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\LAB_09_Revisao_Vetores_Busca_APII.pdf",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\LAB_09_Revisao_Vetores_Busca_APII.pdf",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\LAB_12_Revisao_Structs_C.pdf",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\LAB_12_Revisao_Structs_C.pdf",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\LISTA 1-CINEMATICA.docx",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\LISTA 1-CINEMATICA.docx",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\LISTA 2 CINEMATICA VETORIAL E LEIS DE NEWTON.docx",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\LISTA 2 CINEMATICA VETORIAL E LEIS DE NEWTON.docx",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\LISTA 3 DINAMICA-LEIS DE NEWTON.docx",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\LISTA 3 DINAMICA-LEIS DE NEWTON.docx",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\LISTA 7 - EXTON ( 10 e 11 ) (1).doc",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\LISTA 7 - EXTON ( 10 e 11 ) (1).doc",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\LISTA 7 - EXTON ( 10 e 11 ).doc",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\LISTA 7 - EXTON ( 10 e 11 ).doc",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\Lista Basilio FUVEST.pdf",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\Lista Basilio FUVEST.pdf",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\Lista Extra de Integrais.pdf",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\Lista Extra de Integrais.pdf",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\LISTA ZERO (1).docx",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\LISTA ZERO (1).docx",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\LISTA ZERO (2).docx",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\LISTA ZERO (2).docx",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\LISTA ZERO (3).docx",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\LISTA ZERO (3).docx",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\LISTA ZERO.docx",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\LISTA ZERO.docx",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\lista_planos.pdf",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\lista_planos.pdf",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\lista_produto_vetorial_cossenos_retas.pdf",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\lista_produto_vetorial_cossenos_retas.pdf",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\MAT 1'2.jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\MAT 1'2.jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\MAT 1;2.jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\MAT 1;2.jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\MAT 3;4 (1).jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\MAT 3;4 (1).jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\MAT 3;4.jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\MAT 3;4.jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\MAT-3'4.jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\MAT-3'4.jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\Matheus Barbosa H11.txt",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\Matheus Barbosa H11.txt",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\matheus barbosa.txt",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\matheus barbosa.txt",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\Matheus sobreira barbosa (1).txt",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\Matheus sobreira barbosa (1).txt",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\Matheus Sobreira Barbosa(10771616).txt",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\Matheus Sobreira Barbosa(10771616).txt",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\Matheus Sobreira Barbosa. lab 07.docx",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\Matheus Sobreira Barbosa. lab 07.docx",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\MATHEUS SOBREIRA BARBOSA.txt",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\MATHEUS SOBREIRA BARBOSA.txt",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\MatheusBarbosa.docx",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\MatheusBarbosa.docx",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\MatheusBarbosa_10771616_tm12.txt",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\MatheusBarbosa_10771616_tm12.txt",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\MatheusBr.txt",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\MatheusBr.txt",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\Microsoft.Services.Store.winmd",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Outros\\Microsoft.Services.Store.winmd",
+        "category": "Outros"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\Micrômetro (1).docx",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\Micrômetro (1).docx",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\Micrômetro.docx",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\Micrômetro.docx",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\mind_maps_modal_verbs.docx",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\mind_maps_modal_verbs.docx",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\mingw-get-setup.exe",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Executáveis\\mingw-get-setup.exe",
+        "category": "Executáveis"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\Minuta___Portaria___Bilhete_Unico___Anexo_II___05_04_2019 (1) - PORT. 050-19-SMT.GAB.pdf",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\Minuta___Portaria___Bilhete_Unico___Anexo_II___05_04_2019 (1) - PORT. 050-19-SMT.GAB.pdf",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\Modelo_Relatorio_Extensionista_ESCOLA-ALUNOS Modelo (1).docx",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\Modelo_Relatorio_Extensionista_ESCOLA-ALUNOS Modelo (1).docx",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\Modelo_Relatorio_Extensionista_ESCOLA-ALUNOS Modelo.docx",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\Modelo_Relatorio_Extensionista_ESCOLA-ALUNOS Modelo.docx",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\msys2-x86_64-20260611.exe",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Executáveis\\msys2-x86_64-20260611.exe",
+        "category": "Executáveis"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\mysql-workbench-26.7.0-winx64.msi",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Executáveis\\mysql-workbench-26.7.0-winx64.msi",
+        "category": "Executáveis"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\nemotron.py",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Programação\\nemotron.py",
+        "category": "Programação"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\nemotron_ultra.py",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Programação\\nemotron_ultra.py",
+        "category": "Programação"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\NuclearNinja.pptx",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Outros\\NuclearNinja.pptx",
+        "category": "Outros"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\painel-lixeiras (1).html",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Programação\\painel-lixeiras (1).html",
+        "category": "Programação"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\painel-lixeiras.html",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Programação\\painel-lixeiras.html",
+        "category": "Programação"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\PBIDesktopSetup_x64.exe",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Executáveis\\PBIDesktopSetup_x64.exe",
+        "category": "Executáveis"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\PESQUISA LABORATORIO 00.docx",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\PESQUISA LABORATORIO 00.docx",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\Plano de ensino projetos tecnológicos I 2026-2 (1).docx",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\Plano de ensino projetos tecnológicos I 2026-2 (1).docx",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\poster-lixeira-inteligente.pptx",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Outros\\poster-lixeira-inteligente.pptx",
+        "category": "Outros"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\PREENCHIDO Anexo II da Portaria SMT nº 50_2019 - Formulário de Solicitação - B.U Pessoa com Deficiência.docx",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\PREENCHIDO Anexo II da Portaria SMT nº 50_2019 - Formulário de Solicitação - B.U Pessoa com Deficiência.docx",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\Preenchido formulário SPTRANS (1).pdf",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\Preenchido formulário SPTRANS (1).pdf",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\Preenchido formulário SPTRANS.pdf",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\Preenchido formulário SPTRANS.pdf",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\prints dos outputs do collab.pdf",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\prints dos outputs do collab.pdf",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\produtividade_policial.ipynb",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Outros\\produtividade_policial.ipynb",
+        "category": "Outros"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\projeto_01_03.py",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Programação\\projeto_01_03.py",
+        "category": "Programação"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\Projeto_Roubo_Veiculos_SSP_ALUNO.ipynb",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Outros\\Projeto_Roubo_Veiculos_SSP_ALUNO.ipynb",
+        "category": "Outros"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\Projeto_Seguranca_Urbana_ML_Roteiro_Professor.docx",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\Projeto_Seguranca_Urbana_ML_Roteiro_Professor.docx",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\provas-da-1-fase-da-fuvest-2025.zip",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Compactados\\provas-da-1-fase-da-fuvest-2025.zip",
+        "category": "Compactados"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\provas-fuvest-2025-2-fase.zip",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Compactados\\provas-fuvest-2025-2-fase.zip",
+        "category": "Compactados"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\q-5-6.jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\q-5-6.jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\q1-2 (1).jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\q1-2 (1).jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\q1-2 (2).jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\q1-2 (2).jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\q1-2 (3).jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\q1-2 (3).jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\q1-2.jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\q1-2.jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\q3-4 (1).jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\q3-4 (1).jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\q3-4 (2).jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\q3-4 (2).jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\q3-4.jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\q3-4.jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\q5-6.jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\q5-6.jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\q7-8 (1).jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\q7-8 (1).jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\q7-8 (2) (1).jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\q7-8 (2) (1).jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\q7-8 (2).jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\q7-8 (2).jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\q7-8 (3).jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\q7-8 (3).jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\q7-8.jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\q7-8.jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\q9-10 (1).jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\q9-10 (1).jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\q9-10 (2).jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\q9-10 (2).jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\q9-10.jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\q9-10.jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\QUI 1'2.jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\QUI 1'2.jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\QUI 3'4.jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\QUI 3'4.jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\ranking_roubos_2020.ipynb",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Outros\\ranking_roubos_2020.ipynb",
+        "category": "Outros"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\Recurso especial FUVEST.jpg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\Recurso especial FUVEST.jpg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\red enem.jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\red enem.jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\redação fuv.jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\redação fuv.jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\redação plantao.docx",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\redação plantao.docx",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\redação plantão.jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\redação plantão.jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\redação unic.jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\redação unic.jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\redação.jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\redação.jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\REDAÇÃO_ENEM+VESTIBULARES_com_Pauta1.pdf",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\REDAÇÃO_ENEM+VESTIBULARES_com_Pauta1.pdf",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\relatorio composicao forcas.docx",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\relatorio composicao forcas.docx",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\relatorio micrometro.docx",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\relatorio micrometro.docx",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\relatorio queda livre (1).docx",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\relatorio queda livre (1).docx",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\relatorio queda livre.docx",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\relatorio queda livre.docx",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\relatorio-extensao-lixeira-inteligente.docx",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\relatorio-extensao-lixeira-inteligente.docx",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\relatorio-final-lixeira-inteligente.docx",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\relatorio-final-lixeira-inteligente.docx",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\relatorio-lixeira-inteligente.docx",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\relatorio-lixeira-inteligente.docx",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\Relatorio_Energia_Nuclear.docx",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\Relatorio_Energia_Nuclear.docx",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\relatorio_modelo (1).docx",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\relatorio_modelo (1).docx",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\relatorio_modelo (2).docx",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\relatorio_modelo (2).docx",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\relatorio_modelo.docx",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\relatorio_modelo.docx",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\relatorio_projetotecnologico.doc",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\relatorio_projetotecnologico.doc",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\relatoriofinal-paraenvio_smartcleaners.docx",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\relatoriofinal-paraenvio_smartcleaners.docx",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\relatório micrometro certo-PDF.pdf",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\relatório micrometro certo-PDF.pdf",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\Resumo_Banco_de_Dados (1).docx",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\Resumo_Banco_de_Dados (1).docx",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\Resumo_Banco_de_Dados.docx",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\Resumo_Banco_de_Dados.docx",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\Resumo_Banco_de_Dados.pdf",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\Resumo_Banco_de_Dados.pdf",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\Resumo_Banco_de_Dados_com_Gabarito.pdf",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\Resumo_Banco_de_Dados_com_Gabarito.pdf",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\rev enem 25 Fred.pdf",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\rev enem 25 Fred.pdf",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\rev fisica ze.pdf",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\rev fisica ze.pdf",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\RobloxPlayerInstaller.exe",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Executáveis\\RobloxPlayerInstaller.exe",
+        "category": "Executáveis"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\Roteiro de aula - Aula 6 - Frente 3.pdf",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\Roteiro de aula - Aula 6 - Frente 3.pdf",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\Roteiro de aula - Aulas 8 e 9 - Frente 3.pdf",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\Roteiro de aula - Aulas 8 e 9 - Frente 3.pdf",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\segundo modelo de apresentação.pptx",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Outros\\segundo modelo de apresentação.pptx",
+        "category": "Outros"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\Semana 0 - Redação 3.pdf",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\Semana 0 - Redação 3.pdf",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\Semana 12.pdf",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\Semana 12.pdf",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\Simulado Unicamp 1ª fase ciclo 01 2025.pdf",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\Simulado Unicamp 1ª fase ciclo 01 2025.pdf",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\Sistema e banco de dados turma 2H (1).txt",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\Sistema e banco de dados turma 2H (1).txt",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\Sistema e banco de dados turma 2H.txt",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\Sistema e banco de dados turma 2H.txt",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\Sistemas de banco de dados.docx",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\Sistemas de banco de dados.docx",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\SpotifySetup.exe",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Executáveis\\SpotifySetup.exe",
+        "category": "Executáveis"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\SteamSetup.exe",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Executáveis\\SteamSetup.exe",
+        "category": "Executáveis"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\TAREFA - INNER E CROSS JOIN (1).pdf",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\TAREFA - INNER E CROSS JOIN (1).pdf",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\TAREFA - INNER E CROSS JOIN.pdf",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\TAREFA - INNER E CROSS JOIN.pdf",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\tarefa 3_Matheus barbosa_10771616.txt",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\tarefa 3_Matheus barbosa_10771616.txt",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\Tarefa complementar.docx",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\Tarefa complementar.docx",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\tarefa lab2_matheus barbosa H11.txt",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\tarefa lab2_matheus barbosa H11.txt",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\Tarefa Mínima Laboratório 10.docx",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\Tarefa Mínima Laboratório 10.docx",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\TAREFA PPROGRAMAÇÃO_3.txt",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\TAREFA PPROGRAMAÇÃO_3.txt",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\tarefa prog.zip",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Compactados\\tarefa prog.zip",
+        "category": "Compactados"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\TEMPLATE - APRES ATIV EXT-ESCOLA-2026-1 Modelo_94bf461bd93529df2f729ca50a9811f3.pptx",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Outros\\TEMPLATE - APRES ATIV EXT-ESCOLA-2026-1 Modelo_94bf461bd93529df2f729ca50a9811f3.pptx",
+        "category": "Outros"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\template - extensão - formulário (1).doc",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\template - extensão - formulário (1).doc",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\template - extensão - formulário.doc",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\template - extensão - formulário.doc",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\template_poster_mostra_CA  (1).pptx",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Outros\\template_poster_mostra_CA  (1).pptx",
+        "category": "Outros"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\template_poster_mostra_CA  (2).pptx",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Outros\\template_poster_mostra_CA  (2).pptx",
+        "category": "Outros"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\template_poster_mostra_CA .pptx",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Outros\\template_poster_mostra_CA .pptx",
+        "category": "Outros"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\template_poster_mostraTCC1_2025-2.pptx",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Outros\\template_poster_mostraTCC1_2025-2.pptx",
+        "category": "Outros"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\the dark knight rises 2012 (1).jpg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\the dark knight rises 2012 (1).jpg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\the dark knight rises 2012.jpg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\the dark knight rises 2012.jpg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\Tomografia.jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\Tomografia.jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\trabalho DTC aula 8 (1).zip",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Compactados\\trabalho DTC aula 8 (1).zip",
+        "category": "Compactados"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\trabalho DTC aula 8.zip",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Compactados\\trabalho DTC aula 8.zip",
+        "category": "Compactados"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\Trabalho ingles P1.docx",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\Trabalho ingles P1.docx",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\Untitled-1.c",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Programação\\Untitled-1.c",
+        "category": "Programação"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\visual_mind_maps_beginner_modal_verbs.docx",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\visual_mind_maps_beginner_modal_verbs.docx",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\VSCodeUserSetup-x64-1.115.0.exe",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Executáveis\\VSCodeUserSetup-x64-1.115.0.exe",
+        "category": "Executáveis"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\WhatsApp Image 2025-02-23 at 18.52.03.jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\WhatsApp Image 2025-02-23 at 18.52.03.jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\WhatsApp Image 2025-04-15 at 08.54.55 (1).jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\WhatsApp Image 2025-04-15 at 08.54.55 (1).jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\WhatsApp Image 2025-04-15 at 08.54.55.jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\WhatsApp Image 2025-04-15 at 08.54.55.jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\WhatsApp Image 2025-05-05 at 18.16.31.jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\WhatsApp Image 2025-05-05 at 18.16.31.jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\WhatsApp Image 2025-05-05 at 18.16.32 (1).jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\WhatsApp Image 2025-05-05 at 18.16.32 (1).jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\WhatsApp Image 2025-05-05 at 18.16.32 (2).jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\WhatsApp Image 2025-05-05 at 18.16.32 (2).jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\WhatsApp Image 2025-05-05 at 18.16.32.jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\WhatsApp Image 2025-05-05 at 18.16.32.jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\WhatsApp Image 2025-05-05 at 18.16.33 (1).jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\WhatsApp Image 2025-05-05 at 18.16.33 (1).jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\WhatsApp Image 2025-05-05 at 18.16.33 (2).jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\WhatsApp Image 2025-05-05 at 18.16.33 (2).jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\WhatsApp Image 2025-05-05 at 18.16.33.jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\WhatsApp Image 2025-05-05 at 18.16.33.jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\WhatsApp Image 2025-05-05 at 18.16.34 (1).jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\WhatsApp Image 2025-05-05 at 18.16.34 (1).jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\WhatsApp Image 2025-05-05 at 18.16.34 (2).jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\WhatsApp Image 2025-05-05 at 18.16.34 (2).jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\WhatsApp Image 2025-05-05 at 18.16.34.jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\WhatsApp Image 2025-05-05 at 18.16.34.jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\WhatsApp Image 2025-06-09 at 15.46.04 (1).jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\WhatsApp Image 2025-06-09 at 15.46.04 (1).jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\WhatsApp Image 2025-06-09 at 15.46.04.jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\WhatsApp Image 2025-06-09 at 15.46.04.jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\WhatsApp Image 2025-06-09 at 15.46.05 (1).jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\WhatsApp Image 2025-06-09 at 15.46.05 (1).jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\WhatsApp Image 2025-06-09 at 15.46.05.jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\WhatsApp Image 2025-06-09 at 15.46.05.jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\WhatsApp Image 2025-06-09 at 15.46.06 (1).jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\WhatsApp Image 2025-06-09 at 15.46.06 (1).jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\WhatsApp Image 2025-06-09 at 15.46.06 (2).jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\WhatsApp Image 2025-06-09 at 15.46.06 (2).jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\WhatsApp Image 2025-06-09 at 15.46.06 (3).jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\WhatsApp Image 2025-06-09 at 15.46.06 (3).jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\WhatsApp Image 2025-06-09 at 15.46.06.jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\WhatsApp Image 2025-06-09 at 15.46.06.jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\WhatsApp Image 2025-06-09 at 15.47.46 (1).jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\WhatsApp Image 2025-06-09 at 15.47.46 (1).jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\WhatsApp Image 2025-06-09 at 15.47.46.jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\WhatsApp Image 2025-06-09 at 15.47.46.jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\WhatsApp Image 2025-06-15 at 17.00.32 (1).jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\WhatsApp Image 2025-06-15 at 17.00.32 (1).jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\WhatsApp Image 2025-06-15 at 17.00.32 (2).jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\WhatsApp Image 2025-06-15 at 17.00.32 (2).jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\WhatsApp Image 2025-06-15 at 17.00.32.jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\WhatsApp Image 2025-06-15 at 17.00.32.jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\WhatsApp Image 2025-06-15 at 17.01.14.jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\WhatsApp Image 2025-06-15 at 17.01.14.jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\WhatsApp Image 2025-06-15 at 17.02.00.jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\WhatsApp Image 2025-06-15 at 17.02.00.jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\WhatsApp Image 2025-06-15 at 17.03.41.jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\WhatsApp Image 2025-06-15 at 17.03.41.jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\WhatsApp Image 2025-06-15 at 17.03.57.jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\WhatsApp Image 2025-06-15 at 17.03.57.jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\WhatsApp Image 2025-06-15 at 17.05.28.jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\WhatsApp Image 2025-06-15 at 17.05.28.jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\WhatsApp Image 2025-06-15 at 17.06.36.jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\WhatsApp Image 2025-06-15 at 17.06.36.jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\WhatsApp Image 2025-06-15 at 17.07.48.jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\WhatsApp Image 2025-06-15 at 17.07.48.jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\WhatsApp Image 2025-06-29 at 13.23.07.jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\WhatsApp Image 2025-06-29 at 13.23.07.jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\WhatsApp Image 2025-06-29 at 13.24.14.jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\WhatsApp Image 2025-06-29 at 13.24.14.jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\WhatsApp Image 2025-06-29 at 13.24.46.jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\WhatsApp Image 2025-06-29 at 13.24.46.jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\WhatsApp Image 2025-06-29 at 13.25.24.jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\WhatsApp Image 2025-06-29 at 13.25.24.jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\WhatsApp Image 2025-06-29 at 13.25.54 (1).jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\WhatsApp Image 2025-06-29 at 13.25.54 (1).jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\WhatsApp Image 2025-06-29 at 13.25.54.jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\WhatsApp Image 2025-06-29 at 13.25.54.jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\WhatsApp Image 2025-06-29 at 13.26.39 (1).jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\WhatsApp Image 2025-06-29 at 13.26.39 (1).jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\WhatsApp Image 2025-06-29 at 13.26.39.jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\WhatsApp Image 2025-06-29 at 13.26.39.jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\WhatsApp Image 2025-06-29 at 13.27.05.jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\WhatsApp Image 2025-06-29 at 13.27.05.jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\WhatsApp Image 2025-06-29 at 20.40.52.jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\WhatsApp Image 2025-06-29 at 20.40.52.jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\WhatsApp Image 2025-06-29 at 20.48.10 (1).jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\WhatsApp Image 2025-06-29 at 20.48.10 (1).jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\WhatsApp Image 2025-06-29 at 20.48.10 (2).jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\WhatsApp Image 2025-06-29 at 20.48.10 (2).jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\WhatsApp Image 2025-06-29 at 20.48.10.jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\WhatsApp Image 2025-06-29 at 20.48.10.jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\WhatsApp Image 2025-06-29 at 20.48.11 (1).jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\WhatsApp Image 2025-06-29 at 20.48.11 (1).jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\WhatsApp Image 2025-06-29 at 20.48.11.jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\WhatsApp Image 2025-06-29 at 20.48.11.jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\WhatsApp Image 2025-06-29 at 20.48.17 (1).jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\WhatsApp Image 2025-06-29 at 20.48.17 (1).jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\WhatsApp Image 2025-06-29 at 20.48.17.jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\WhatsApp Image 2025-06-29 at 20.48.17.jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\WhatsApp Image 2025-06-29 at 20.48.59 (1).jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\WhatsApp Image 2025-06-29 at 20.48.59 (1).jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\WhatsApp Image 2025-06-29 at 20.48.59 (2).jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\WhatsApp Image 2025-06-29 at 20.48.59 (2).jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\WhatsApp Image 2025-06-29 at 20.48.59.jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\WhatsApp Image 2025-06-29 at 20.48.59.jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\WhatsApp Image 2025-06-29 at 20.51.08.jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\WhatsApp Image 2025-06-29 at 20.51.08.jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\WhatsApp Image 2025-06-29 at 20.51.44.jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\WhatsApp Image 2025-06-29 at 20.51.44.jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\WhatsApp Image 2025-06-29 at 20.52.38.jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\WhatsApp Image 2025-06-29 at 20.52.38.jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\WhatsApp Image 2025-06-29 at 20.53.33.jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\WhatsApp Image 2025-06-29 at 20.53.33.jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\WhatsApp Image 2025-06-29 at 20.54.09.jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\WhatsApp Image 2025-06-29 at 20.54.09.jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\WhatsApp Image 2025-06-29 at 20.55.09.jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\WhatsApp Image 2025-06-29 at 20.55.09.jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\WhatsApp Image 2025-06-29 at 20.59.57.jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\WhatsApp Image 2025-06-29 at 20.59.57.jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\WhatsApp Image 2025-08-19 at 17.31.57.jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\WhatsApp Image 2025-08-19 at 17.31.57.jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\WhatsApp Image 2025-09-14 at 16.52.20 (1).jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\WhatsApp Image 2025-09-14 at 16.52.20 (1).jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\WhatsApp Image 2025-09-14 at 16.52.20 (2).jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\WhatsApp Image 2025-09-14 at 16.52.20 (2).jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\WhatsApp Image 2025-09-14 at 16.52.20 (3).jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\WhatsApp Image 2025-09-14 at 16.52.20 (3).jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\WhatsApp Image 2025-09-14 at 16.52.20.jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\WhatsApp Image 2025-09-14 at 16.52.20.jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\WhatsApp Image 2025-09-14 at 16.52.21.jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\WhatsApp Image 2025-09-14 at 16.52.21.jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\WhatsApp Image 2025-09-14 at 17.05.00.jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\WhatsApp Image 2025-09-14 at 17.05.00.jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\WhatsApp Image 2025-09-14 at 17.05.54.jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\WhatsApp Image 2025-09-14 at 17.05.54.jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\WhatsApp Image 2025-09-14 at 17.08.01.jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\WhatsApp Image 2025-09-14 at 17.08.01.jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\WhatsApp Image 2025-09-14 at 17.08.39.jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\WhatsApp Image 2025-09-14 at 17.08.39.jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\WhatsApp Image 2025-09-14 at 17.09.31.jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\WhatsApp Image 2025-09-14 at 17.09.31.jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\WhatsApp Image 2025-09-14 at 17.10.15.jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\WhatsApp Image 2025-09-14 at 17.10.15.jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\WhatsApp Image 2025-09-24 at 17.52.39.jpeg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\WhatsApp Image 2025-09-24 at 17.52.39.jpeg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\WhatsApp Unknown 2026-09-17 at 20.21.06.zip",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Compactados\\WhatsApp Unknown 2026-09-17 at 20.21.06.zip",
+        "category": "Compactados"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\WhatsApp Video 2026-04-07 at 20.26.10.mp4",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Vídeos\\WhatsApp Video 2026-04-07 at 20.26.10.mp4",
+        "category": "Vídeos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\WhatsApp Video 2026-04-07 at 20.26.28.mp4",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Vídeos\\WhatsApp Video 2026-04-07 at 20.26.28.mp4",
+        "category": "Vídeos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\WhatsApp Video 2026-08-29 at 11.41.53.mp4",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Vídeos\\WhatsApp Video 2026-08-29 at 11.41.53.mp4",
+        "category": "Vídeos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\Zoom_cm_fo42mnktZ9vvrZo4_mmxT0Dgn6R+v2XV4hwGOldBPt+tv1BH091bI9@jaSW-YdNhE5FFNTP_kbfb401f70c0fc256_.exe",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Executáveis\\Zoom_cm_fo42mnktZ9vvrZo4_mmxT0Dgn6R+v2XV4hwGOldBPt+tv1BH091bI9@jaSW-YdNhE5FFNTP_kbfb401f70c0fc256_.exe",
+        "category": "Executáveis"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\ZoomInstallerFull.exe",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Executáveis\\ZoomInstallerFull.exe",
+        "category": "Executáveis"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\~$latoriofinal-paraenvio_smartcleaners.docx",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\~$latoriofinal-paraenvio_smartcleaners.docx",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\ÉTICA E CIDADANIA.docx",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Documentos\\ÉTICA E CIDADANIA.docx",
+        "category": "Documentos"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\☽.jpg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\☽.jpg",
+        "category": "Imagens"
+      },
+      {
+        "source": "C:\\Users\\Matheus\\Downloads\\🦇.jpg",
+        "destination": "C:\\Users\\Matheus\\Downloads\\Imagens\\🦇.jpg",
+        "category": "Imagens"
+      }
+    ]
+  }
+]

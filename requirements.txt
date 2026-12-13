@@ -1,0 +1,2 @@
+# Nenhuma dependência externa na Etapa 1.
+# Python 3.12+ e Tkinter são suficientes para a base do projeto.
